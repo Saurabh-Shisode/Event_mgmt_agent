@@ -1,0 +1,12 @@
+langchain-groq
+langchain-google-genai
+langchain-mcp-adapters
+mcp
+requests
+langgraph
+langchain
+langchain_core
+aiohttp
+dotenv
+typing_extensions
+
